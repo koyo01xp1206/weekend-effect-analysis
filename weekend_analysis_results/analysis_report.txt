@@ -1,0 +1,59 @@
+Weekend Effect Analysis Report
+===================================
+Generated: 2025-08-20 13:47:40
+Period: 2010-08-24 to 2025-08-20
+
+US Market: SPY (3771 trading days)
+JP Market: EWJ (3771 trading days)
+
+FINDINGS:
+
+US SPY Weekend Effect:
+  Observations: 680
+  Mean Return: -0.000095 (-0.0095%)
+  Std Dev: 0.008640
+  Win Rate: 54.12%
+  t-statistic: -0.287
+  p-value: 0.7744
+  Sharpe-like: -0.079
+
+
+US SPY Baseline:
+  Observations: 766
+  Mean Return: 0.000530 (0.0530%)
+  Std Dev: 0.006193
+  Win Rate: 58.09%
+  t-statistic: 2.368
+  p-value: 0.0181
+  Sharpe-like: 0.617
+
+
+JP EWJ Weekend Effect:
+  Observations: 680
+  Mean Return: -0.000771 (-0.0771%)
+  Std Dev: 0.010386
+  Win Rate: 49.41%
+  t-statistic: -1.937
+  p-value: 0.0532
+  Sharpe-like: -0.536
+
+
+JP EWJ Baseline:
+  Observations: 766
+  Mean Return: 0.000138 (0.0138%)
+  Std Dev: 0.008857
+  Win Rate: 50.91%
+  t-statistic: 0.431
+  p-value: 0.6665
+  Sharpe-like: 0.112
+
+
+STATISTICAL TESTS:
+US Weekend vs Baseline: t=-1.563, p=0.1184
+JP Weekend vs Baseline: t=-1.780, p=0.0753
+
+NOTES:
+- Weekend effect measures Friday close to Monday open returns
+- Baseline measures Tuesday close to Wednesday open returns
+- Only includes weeks where Friday was followed by Monday (no holidays)
+- This is for educational research only, not investment advice

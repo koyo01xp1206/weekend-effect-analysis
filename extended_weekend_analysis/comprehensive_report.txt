@@ -1,0 +1,49 @@
+EXTENDED WEEKEND EFFECT ANALYSIS REPORT
+==================================================
+Generated: 2025-08-20 13:56:44
+Analysis Period: 2010-08-24 to 2025-08-20
+
+HYPOTHESIS TESTS CONDUCTED:
+
+1. ALL WEEKDAY PAIRS ANALYSIS
+   - Tested returns for all 20 possible weekday combinations
+   - Identifies if Friday→Monday is uniquely poor
+
+2. SEASONAL VARIATION TEST
+   - Monthly and quarterly patterns in weekend effect
+   - Tests if effect is stronger in certain periods
+
+3. TIME-VARYING ANALYSIS
+   - Rolling 3-year windows to test stability
+   - Identifies if effect is strengthening/weakening
+
+4. MARKET SEGMENT ANALYSIS
+   - Tests across different market cap categories
+   - International market comparison
+
+5. COMPREHENSIVE STATISTICAL TESTS
+   - Parametric and non-parametric tests
+   - Tests for equal means and distributions
+
+KEY FINDINGS:
+
+- Weekend Effect: -0.000095 (-0.0095%)
+- Baseline Effect: 0.000531 (0.0531%)
+- Difference: -0.000626 (-0.0626%)
+
+STATISTICAL SIGNIFICANCE:
+- T-test p-value: 0.117627
+- Mann-Whitney p-value: 0.366449
+- Kolmogorov-Smirnov p-value: 0.181487
+
+VISUALIZATIONS CREATED:
+- day_pair_heatmap.png: All weekday combinations
+- rolling_weekend_effect.png: Time-varying analysis
+- seasonal_patterns.png: Monthly/quarterly patterns
+
+INTERPRETATION:
+- p < 0.05: Statistically significant difference
+- p < 0.01: Highly significant difference
+- p < 0.001: Very highly significant difference
+
+This analysis provides multiple independent tests of the weekend effect hypothesis.
