@@ -167,4 +167,31 @@ Interested in extending this research? Consider:
 **Data Source**: Yahoo Finance via yfinance library  
 **Last Updated**: August 2025  
 **Research Focus**: Market efficiency and calendar anomalies
-```
+
+
+## 🔬 Extended Analysis Discoveries
+
+### Time-Varying Effect
+The weekend effect **changes dramatically over time**:
+- **2010-2011**: Strong positive effect (+0.2% to +0.35%)
+- **2012-2017**: Mostly negative or neutral  
+- **2018-2020**: Moderate positive effect
+- **2020-2025**: Strongly negative effect
+
+### All Weekday Pairs Comparison
+Friday→Monday is **NOT the worst** day transition:
+- **Worst**: Thursday→Monday (-0.17%)
+- **Weekend Effect**: Friday→Monday (-0.0095%)
+- **Best**: Friday→Wednesday (+0.35%)
+
+### Seasonal Patterns
+- **Q1 (Jan-Mar)**: Consistently negative (-0.17%)
+- **Q4 (Oct-Dec)**: Strongly positive (+0.12%)
+- **Winter months**: Worst performance
+- **Fall months**: Best performance
+
+### Statistical Robustness
+Multiple statistical tests confirm **no significant weekend effect**:
+- T-test: p = 0.118 (not significant)
+- Mann-Whitney U: p = 0.371 (not significant)  
+- Kolmogorov-Smirnov: p = 0.174 (not significant)
